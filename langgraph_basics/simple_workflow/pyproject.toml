@@ -1,0 +1,12 @@
+[project]
+name = "simple-workflow"
+version = "0.1.0"
+description = "This is simple workflow based example in langgraph"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "ipykernel>=7.1.0",
+    "langchain>=1.0.8",
+    "langgraph>=1.0.3",
+    "python-dotenv>=1.2.1",
+]
